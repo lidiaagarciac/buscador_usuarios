@@ -8,7 +8,7 @@ import CONFIG from "./config/config";
 
 
 function App() {
-  const [query, setQuery] = useState(0);
+  const [query, setQuery] = useState("");
   const [resultado, setResultado] = useState(null);
   const [error, setError] = useState(null);
 
